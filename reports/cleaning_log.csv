@@ -1,0 +1,8 @@
+step,reason,rows_removed,rows_remaining
+0,Raw rows loaded,0,636609
+1,Lodgement date missing or unreadable,0,636609
+2,Postcode missing or outside 2000-2999,0,636609
+3,"Dwelling type not F, H or T (other, unknown or invalid code)",48232,588377
+4,Bedrooms unknown or not a whole number from 0 to 6,1999,586378
+5,0 bedrooms but not a unit (studios are units),371,586007
+6,"Weekly rent unknown or outside $100-$5,000",1185,584822
